@@ -32,6 +32,7 @@ public sealed class GearCompareAltMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         _context = context;
         Original = OriginalFiles.Folder(context);
         if (Original is { } original) context.AddTranslations("gear_compare", original);

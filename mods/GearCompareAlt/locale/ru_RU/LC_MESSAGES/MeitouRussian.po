@@ -1,0 +1,205 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "B against A"
+msgstr "Б против А"
+
+msgid "Show while held"
+msgstr "Показывать при удержании"
+
+msgid "TooltipRuntime.ItemLines, PlaceTooltip or CombatOf not found: no comparison panel"
+msgstr "TooltipRuntime.ItemLines, PlaceTooltip или CombatOf не найдены: нет панели сравнения"
+
+msgid "the Crafting tab's members were not found: no recipe comparison"
+msgstr "Члены вкладки «Крафтинг» не найдены: нет сравнения рецептов"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Compares the item under the cursor with what is worn: a panel next to the item description."
+msgstr "Сравнивает предмет под курсором с тем, что носится: панель рядом с описанием предмета."
+
+msgid "The panel is visible only while this key is held."
+msgstr "Панель видна только при удерживании этого ключа."
+
+msgid "Panel"
+msgstr "Панель"
+
+msgid "Compare with an empty slot"
+msgstr "Сравнение с пустым слотом"
+
+msgid "On - compare with an empty slot too, Worn: nothing. Off - no panel when nothing suitable is worn."
+msgstr "On — сравните с пустым слотом тоже, Worn: ничего. Выключено - нет панели, когда ничего подходящего не надето."
+
+msgid "Compare recipes"
+msgstr "Сравнить рецепты"
+
+msgid "On the Crafting tab, right-click two lines of the Items list: the first is marked green (A), the second "
+msgstr "На вкладке Crafting щелкните правой кнопкой мыши две строки списка предметов: первая отмечена зелёной (A), вторая "
+
+msgid "blue (B), and a panel compares them. Right-click a marked line to unmark it. Armour and limbs are compared at masterwork grade, weapons "
+msgstr "Синий (B), и панель сравнивает их. Нажмите правой кнопкой мыши помеченную линию, чтобы разметить ее. Броня и конечности сравниваются на мастер-классе, оружие "
+
+msgid "at the model of the line."
+msgstr "В модели линии."
+
+msgid "Crafting"
+msgstr "ремесло"
+
+msgid "Total percentage"
+msgstr "Общий процент"
+
+msgid "A total at the bottom of the panel: the main axis, plus a bonus for each better property, minus one for "
+msgstr "Итого в нижней части панели: основная ось, плюс бонус за каждое лучшее свойство, минус один за "
+
+msgid "each worse property and for extra weight."
+msgstr "Каждое свойство хуже и для лишнего веса."
+
+msgid "Total"
+msgstr "Итого"
+
+msgid "Per property, %"
+msgstr "на имущество, %"
+
+msgid "How many percent each property that got better adds to the total, and each one that got worse takes away."
+msgstr "Сколько процентов каждая собственность, которая стала лучше, добавляет к общей сумме, и каждая, которая стала хуже, отнимает."
+
+msgid "Per extra kg, %"
+msgstr "на лишний кг, %"
+
+msgid "How many percent each extra kilogram takes away from the total."
+msgstr "Сколько процентов каждый лишний килограмм отнимает у общей суммы?"
+
+msgid "Better"
+msgstr "Лучше."
+
+msgid "Colour of what gets better. auto - like the +2 in the game's item tooltip, or #RRGGBB."
+msgstr "Цвет того, что становится лучше. Auto - как +2 в инструменте элемента игры, или #RRGGBB."
+
+msgid "Colours"
+msgstr "Цвета"
+
+msgid "Worse"
+msgstr "Хуже."
+
+msgid "Colour of what gets worse. auto - like the -1 in the game's item tooltip, or #RRGGBB."
+msgstr "Цвет того, что становится хуже. Auto - как -1 в инструменте элемента игры, или #RRGGBB."
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "Details in the log: the item under the cursor, for whom, what it is compared with. Written only when the "
+msgstr "Подробности в журнале: товар под курсором, для кого, с чем его сравнивают. Написано только тогда, когда "
+
+msgid "item changes."
+msgstr "пункт меняется."
+
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+msgid "Acid protection"
+msgstr "Защита от кислот"
+
+msgid "Gas protection"
+msgstr "Защита газа"
+
+msgid "Burning protection"
+msgstr "Защита от ожогов"
+
+msgid "Dust storm protection"
+msgstr "Защита от пыльных бурь"
+
+msgid "Rain protection"
+msgstr "Защита от дождя"
+
+msgid "Cut resistance"
+msgstr "Сокращение сопротивления"
+
+msgid "Blunt resistance"
+msgstr "Резкое сопротивление"
+
+msgid "Harpoon resistance"
+msgstr "Сопротивление гарпуну"
+
+msgid "Cut resistance efficiency"
+msgstr "Эффективность резистентности"
+
+msgid "Coverage: "
+msgstr "Охват: "
+
+msgid "Protection (with coverage)"
+msgstr "Защита (с покрытием)"
+
+msgid "Martial arts"
+msgstr "Боевые искусства"
+
+msgid "Combat speed"
+msgstr "Скорость боя"
+
+msgid "Ranged skills"
+msgstr "Диапазон навыков"
+
+msgid "Fist injuries"
+msgstr "Травмы кулаками"
+
+msgid "Cut damage"
+msgstr "Режущий урон"
+
+msgid "Blunt damage"
+msgstr "Дробящий урон"
+
+msgid "Armour penetration"
+msgstr "Проникновение брони"
+
+msgid "Weapon length"
+msgstr "Длина оружия"
+
+msgid "Combat weight"
+msgstr "Боевой вес"
+
+msgid "Damage (cut + blunt)"
+msgstr "Урон (режущий и дробящий)"
+
+msgid "Shot speed"
+msgstr "Скорость выстрела"
+
+msgid "Aim speed"
+msgstr "Скорость прицеливания"
+
+msgid "Reload time"
+msgstr "Время перезагрузки"
+
+msgid "Damage (per shot)"
+msgstr "Урон за выстрел"
+
+msgid "Damage vs robots"
+msgstr "Урон по роботам"
+
+msgid "Damage vs humans"
+msgstr "Ущерб против людей"
+
+msgid "Damage vs animals"
+msgstr "Ущерб против животных"
+
+msgid "Damage vs"
+msgstr "Ущерб vs"
+
+msgid "Limb HP"
+msgstr "Лимб HP"
+
+msgid "Unarmed damage"
+msgstr "Урон без оружия"
+
+msgid "No difference"
+msgstr "Без разницы."
+
+msgid "Weight, kg"
+msgstr "Вес, кг"
+
+msgid "Worn"
+msgstr "Надето"
+
+msgid "nothing"
+msgstr "ничего"
